@@ -1,3 +1,8 @@
+<img width="558" height="328" alt="Screenshot 2026-12-28 184842" src="https://github.com/user-attachments/assets/fede57d0-2b63-4c26-9417-cb829fd46d27" />
+<img width="549" height="330" alt="display1" src="https://github.com/user-attachments/assets/a98a4f60-1a6a-4dc3-b7c5-1bac7e7738c2" />
+
+<img width="552" height="331" alt="display3" src="https://github.com/user-attachments/assets/1200d876-ebe4-4f73-becf-df77b447479c" />
+
 # ESP32 Weather Station Build
 
 A touchscreen weather station for the Elecrow CrowPanel Advance 7.0" (ESP32-S3, 800 x 480). It shows the time, the current conditions and a three-day forecast from Open-Meteo, plus readings from Govee Bluetooth thermometers. It also keeps a record of its own health that you can read on the screen or from a web page on your home network.
